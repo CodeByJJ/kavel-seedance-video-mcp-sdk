@@ -1,0 +1,11 @@
+{
+  "name": "kavel-seedance-video-mcp",
+  "version": "1.0.0",
+  "description": "Kavel is a free AI video generator and AI image generator — 4K clips with sound, and images you can run without an account or a card. Motion video prompt planner and MCP toolkit.",
+  "homepage": "https://www.kavel.ai/",
+  "repository": "https://github.com/CodeByJJ/kavel-seedance-video-mcp-sdk",
+  "license": "MIT",
+  "skills": [
+    "./SKILL.md"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "kavel-seedance-video-mcp-sdk",
+  "version": "1.0.0",
+  "description": "Kavel is a free AI video generator and AI image generator — 4K clips with sound, and images you can run without an account or a card. Local stdio helper + remote Streamable HTTP MCP bridge.",
+  "websiteUrl": "https://www.kavel.ai/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.kavel.ai/api/mcp"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Kavel Seedance Motion &amp; Sound Prompt Workbench</title>
+  <meta name="description" content="Kavel is a free AI video generator and AI image generator — 4K clips with sound, and images you can run without an account or a card." />
+  <style>
+    body{font-family:system-ui,-apple-system,sans-serif;max-width:860px;margin:0 auto;padding:32px 20px;background:#0b1020;color:#e6edf7;line-height:1.6}
+    a{color:#7dd3fc} .card{background:#131b31;border:1px solid #243252;border-radius:12px;padding:20px;margin:18px 0}
+    label{display:block;font-size:14px;margin:10px 0 4px;color:#b8c7e0}
+    input,select,textarea{width:100%;box-sizing:border-box;background:#0b1020;color:#fff;border:1px solid #2e4068;border-radius:8px;padding:10px}
+    button{margin-top:12px;background:#38bdf8;color:#08101e;border:0;border-radius:8px;padding:10px 16px;font-weight:600;cursor:pointer}
+    pre{background:#070b16;padding:14px;border-radius:8px;overflow:auto;white-space:pre-wrap}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Kavel Seedance Motion &amp; Sound Prompt Workbench</h1>
+    <p>Kavel is a free AI video generator and AI image generator — 4K clips with sound, and images you can run without an account or a card.</p>
+    <p>Build camera movement and synchronized sound prompts locally in your browser, then run them on <a href="https://www.kavel.ai/">Kavel</a> or connect your coding agent through the remote MCP server.</p>
+  </header>
+  <section class="card">
+    <h2>Interactive Camera + Foley Prompt Builder</h2>
+    <label for="subj">Subject or Photo Scene</label>
+    <input id="subj" value="Ceramic espresso cup on a rain-streaked cafe window sill" />
+    <label for="act">Motion &amp; Lighting Cue</label>
+    <input id="act" value="warm steam rises slowly while city headlights drift outside" />
+    <label for="preset">Camera Preset</label>
+    <select id="preset">
+      <option value="dolly_in">Slow Dolly-In (Eye Level)</option>
+      <option value="orbit_360">Smooth 180-Degree Orbit</option>
+      <option value="handheld_doc">Handheld Documentary Tracking</option>
+      <option value="macro_reveal">Macro Pull-Back Reveal</option>
+    </select>
+    <label for="aspect">Aspect Ratio</label>
+    <select id="aspect"><option>16:9</option><option>9:16</option><option>1:1</option></select>
+    <button id="gen">Generate Prompt</button>
+    <pre id="out"></pre>
+  </section>
+  <section class="card">
+    <h2>Core Kavel Resources &amp; Endpoints</h2>
+    <ul>
+      <li>Studio homepage: <a href="https://www.kavel.ai/">Kavel</a></li>
+      <li>Video generator hub: <a href="https://www.kavel.ai/video">https://www.kavel.ai/video</a></li>
+      <li>Seedance 1.5 video workflow: <a href="https://www.kavel.ai/video/seedance-1-5-pro">https://www.kavel.ai/video/seedance-1-5-pro</a></li>
+      <li>Image generator hub: <a href="https://www.kavel.ai/image">https://www.kavel.ai/image</a></li>
+      <li>Music &amp; custom songs: <a href="https://www.kavel.ai/music">https://www.kavel.ai/music</a></li>
+      <li>Free browser GIF utility: <a href="https://www.kavel.ai/free/gif-speed-changer">https://www.kavel.ai/free/gif-speed-changer</a></li>
+      <li>Pricing: <a href="https://www.kavel.ai/pricing">https://www.kavel.ai/pricing</a></li>
+      <li>Remote MCP endpoint: <a href="https://www.kavel.ai/api/mcp">https://www.kavel.ai/api/mcp</a></li>
+      <li>Machine-readable docs: <a href="https://www.kavel.ai/llms.txt">https://www.kavel.ai/llms.txt</a></li>
+    </ul>
+  </section>
+  <script>
+    const P={dolly_in:["slow dolly-in at eye level","subtle room tone with gentle natural ambience"],orbit_360:["smooth 180-degree orbital pan","crisp foley and atmospheric breeze"],handheld_doc:["natural handheld documentary tracking shot","authentic environmental street sound"],macro_reveal:["steady macro pull-back reveal","soft tactile foley soundscape"]};
+    function render(){const s=document.getElementById("subj").value.trim(),a=document.getElementById("act").value.trim(),k=document.getElementById("preset").value,ar=document.getElementById("aspect").value;document.getElementById("out").textContent=s+", "+a+". Camera: "+P[k][0]+". Sound: "+P[k][1]+". Aspect: "+ar+", crisp temporal consistency.";}
+    document.getElementById("gen").addEventListener("click",render);render();
+  </script>
+</body>
+</html>

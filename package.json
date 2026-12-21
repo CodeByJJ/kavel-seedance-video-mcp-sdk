@@ -1,0 +1,18 @@
+{
+  "name": "kavel-seedance-video-mcp-sdk",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Zero-dependency Node 20+ stdio MCP server, TypeScript/JS SDK, Python helper, and motion prompt planner for Kavel AI video workflows.",
+  "bin": {
+    "kavel-seedance-mcp": "./src/mcp-server.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "license": "MIT",
+  "homepage": "https://codebyjj.github.io/kavel-seedance-video-mcp-sdk/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/CodeByJJ/kavel-seedance-video-mcp-sdk"
+  }
+}
